@@ -1,4 +1,4 @@
-# Welcome
+# GBIF Data Validator Wiki
 
 Welcome to the wiki of the [GBIF Data Validator](https://demo.gbif.org/tools/data-validator), a new and improved version of the [GBIF Darwin Core Archive Validator](http://tools.gbif.org/dwca-validator/home.do) with extended functionality! 
 
