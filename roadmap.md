@@ -1,6 +1,9 @@
+# Project milestones (Roadmap)
+
 ## Table of Contents
-+ [[Introduction|IPT2Versioning.wiki#introduction]]
-+ [[Versioning Policy|IPT2Versioning.wiki#versioning-policy]]
++ [[Introduction|roadmap#introduction]]
++ [[Milestone 1 - Existing API functionality|roadmap#versioning-policy]]
++ [[Milestone 2 - Existing UI functionality |roadmap#versioning-policy]]
 
 ## Introduction
 
