@@ -13,7 +13,7 @@ Below is a list of project milestones for the GBIF Data Validator tool. Each mil
 
 **Summary**: The tool should cover all existing [API functionality](http://tools.gbif.org/dwca-validator/api.do) that the [Darwin Core Archive Validator (2013)](http://tools.gbif.org/dwca-validator/) currently offers users.
 
-**Due date**: 31 December, 2017
+**Due date**: 17 March, 2017
 
 **Requirements**: 
 
@@ -55,7 +55,7 @@ Below is a list of project milestones for the GBIF Data Validator tool. Each mil
 
 **Summary**: The tool should cover all existing UI functionality that the [Darwin Core Archive Validator (2013)](http://tools.gbif.org/dwca-validator/home.do) currently offers users.
 
-**Due date**: 17 March, 2017
+**Due date**: 31 December, 2017
 
 **Requirements**: 
 * Landing (home) page requirements:
