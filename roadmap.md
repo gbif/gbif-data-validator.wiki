@@ -9,7 +9,7 @@
 
 Below is a list of project milestones for the GBIF Data Validator tool. Each milestone consists of a list of requirements. Upon completion of a milestone, the product owner and testers will verify that each requirement has been implemented and is working as expected.
 
-### Milestone 1 - Existing API functionality
+## Milestone 1 - Existing API functionality
 
 **Summary**: The tool should cover all existing [API functionality](http://tools.gbif.org/dwca-validator/api.do) that the [Darwin Core Archive Validator (2013)](http://tools.gbif.org/dwca-validator/) currently offers users.
 
@@ -51,7 +51,7 @@ Below is a list of project milestones for the GBIF Data Validator tool. Each mil
     * Contains columns with line breaking characters (e.g. '\n')
     * Each extension record ID corresponds to an existing core record ID (referential integrity check)
 
-### Milestone 2 - Existing UI functionality 
+## Milestone 2 - Existing UI functionality 
 
 **Summary**: The tool should cover all existing UI functionality that the [Darwin Core Archive Validator (2013)](http://tools.gbif.org/dwca-validator/home.do) currently offers users.
 
