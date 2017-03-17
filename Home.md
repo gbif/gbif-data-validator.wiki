@@ -6,6 +6,7 @@ Please explore the tool's [[Roadmap|Roadmap]] for an overview of what features a
 
 Thanks for your interest and help! 
 
+Yours truly,
 GBIF Data Products and Informatics teams
 
 
