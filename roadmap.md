@@ -3,7 +3,7 @@
 ## Table of Contents
 + [[Introduction|roadmap#introduction]]
 + [[Milestone 1 - Existing API functionality|roadmap#milestone-1---existing-api-functionality]]
-+ [[Milestone 2 - Existing UI functionality |roadmap#versioning-policy]]
++ [[Milestone 2 - Existing UI functionality |roadmap#milestone-2---existing-ui-functionality]]
 
 ## Introduction
 
