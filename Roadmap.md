@@ -2,7 +2,6 @@
 
 ## Table of Contents
 + [[Introduction|roadmap#introduction]]
-+ [[Milestone 1 - Existing API functionality|roadmap#milestone-1---existing-api-functionality]]
 + [[Milestone 2 - Existing UI functionality |roadmap#milestone-2---existing-ui-functionality]]
 
 ## Introduction
@@ -12,44 +11,6 @@ Below is a list of project milestones for the GBIF Data Validator tool. Each mil
 ## Milestone 1 - Existing API functionality
 
 **Summary**: The tool should cover all existing [API functionality](http://tools.gbif.org/dwca-validator/api.do) that the [Darwin Core Archive Validator (2013)](http://tools.gbif.org/dwca-validator/) currently offers users.
-
-**Due date**: 17 March, 2017
-
-**Requirements**: 
-
-* JSON webservice requirements:
-  * The validator exposes a JSON webservice that can be called to validate online archives and will return some basic validation information along with a link to the saved report (HTML report part of Milestone 2) that is stored for one month. 
-  * The webservice must support requests with a minimum of these [existing request parameters](http://tools.gbif.org/dwca-validator/api.do): 
-    * archiveUrl
-    * httpStatusCode
-    * ifModifiedSince
-    * reportId
-  * The JSON response for a validation report must include a minimum of these [existing validation properties](http://tools.gbif.org/dwca-validator/api.do):
-    * archiveUrl  
-    * online
-    * httpStatusCode
-    * valid
-    * metadata
-    * reportId
-    * report
-    * coreRecords
-    * fileRecords (separate count for each file)
-  * A JSON response for a not-modified validation must include at least [existing validation properties](http://tools.gbif.org/dwca-validator/api.do):
-    * archiveUrl  
-    * online
-    * httpStatusCode 
-* Validation requirements
-  * Validate if meta.xml file is valid in accordance with [DwC Text Guidelines](http://rs.tdwg.org/dwc/terms/guides/text/).
-  * Validate if metadata file is valid:
-    * Support Dublin Core, EML, or GBIF Metadata Profile metadata profiles
-    * Validates the file is valid XML 
-  * Validate mapping for each file in archive:
-    * Mapped to valid concept in latest version of extension registered with GBIF
-  * Validate data for each file in archive (up to first 10.000 records in each file):
-    * Contains a unique identifier for each record
-    * Contains columns with verbatim `null` values
-    * Contains columns with line breaking characters (e.g. '\n')
-    * Each extension record ID corresponds to an existing core record ID (referential integrity check)
 
 ## Milestone 2 - Existing UI functionality 
 
